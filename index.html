@@ -1,0 +1,459 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraveKart - Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo"><i class="fa-solid fa-utensils"></i>Crave<span>Kart</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#popular">Popular Food</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="login-btn" id="openLogin"><i class="fa-regular fa-user"></i> Login</button>
+            <button class="cart-btn" id="openCart"><i class="fa-solid fa-cart-shopping"></i>Cart<span id="cartCount">0</span>
+            </button>
+        </div>
+        <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+    </nav>
+</header>
+<section class="hero" id="home">
+    <div class="hero-container">
+        <div class="hero-content">
+            <p class="subtitle"><i class="fa-solid fa-bolt"></i>FAST AND FRESH DELIVERY</p>
+            <h1>Delicious Food<br><span>Delivered To You</span></h1>
+            <p class="hero-description">Discover your favourite food and enjoy delicious
+                meals delivered fresh to your doorstep.
+            </p>
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text"id="searchInput"placeholder="Search your favourite food">
+                <button id="searchBtn">Search</button>
+            </div>
+            <a href="#popular" class="primary-btn">Order Now<i class="fa-solid fa-arrow-right"></i></a>
+            <div class="hero-features">
+                <span><i class="fa-solid fa-clock"></i> Quick Delivery</span>
+                <span><i class="fa-solid fa-leaf"></i> Fresh Food</span>
+            </div>
+        </div>
+        <div class="hero-image-wrap"><img src="hero.jpg"alt="Delicious Pizza"class="hero-image">
+            <div class="rating-card"><i class="fa-solid fa-star"></i>
+                <div>
+                    <strong>4.9/5</strong>
+                    <small>Customer Rating</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="categories section" id="categories">
+    <div class="section-heading">
+        <p class="subtitle">WHAT ARE YOU CRAVING?</p>
+        <h2>Explore Food Categories</h2>
+        <p>Choose your favourite food category</p>
+    </div>
+    <div class="category-container">
+        <a href="#popular" class="category-card" data-category="Pizza">
+            <i class="fa-solid fa-pizza-slice"></i>
+            <h3>Pizza</h3>
+        </a>
+        <a href="#popular" class="category-card" data-category="Burger">
+            <i class="fa-solid fa-burger"></i>
+            <h3>Burger</h3>
+        </a>
+        <a href="#popular" class="category-card" data-category="Biryani">
+            <i class="fa-solid fa-bowl-food"></i>
+            <h3>Biryani</h3>
+        </a>
+        <a href="#popular" class="category-card" data-category="Chinese">
+            <i class="fa-solid fa-utensils"></i>
+            <h3>Chinese</h3>
+        </a>
+        <a href="#popular" class="category-card" data-category="Desserts">
+            <i class="fa-solid fa-ice-cream"></i>
+            <h3>Desserts</h3>
+        </a>
+    </div>
+</section>
+<section class="about-section" id="about">
+    <div class="about-container">
+        <div class="about-images">
+            <div class="about-main-image">
+                <img src="about image.jpg" alt="Delicious grilled food">
+            </div>
+            <div class="experience-badge">
+                <h2>100%</h2>
+                <p>Fresh &amp; tasty</p>
+            </div>
+            <div class="about-small-image">
+                <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=85"
+                    alt="Fresh healthy food">
+            </div>
+        </div>
+        <div class="about-content">
+            <p class="about-subtitle">ABOUT CRAVEKART</p>
+            <h2>
+                Good Food,<br>
+                <span>Happy Moments</span>
+            </h2>
+            <p class="about-description">
+                CraveKart makes ordering your favorite food simple,
+                quick and convenient.
+            </p>
+            <p class="about-description">
+                From delicious meals to doorstep delivery, we bring
+                great food and happy moments together. Discover tasty
+                choices made to satisfy every craving.
+            </p>
+            <a href="#popular" class="about-button">Explore Food <i class="fa-solid fa-arrow-right"></i></a>
+            <div class="about-features">
+                <span><i class="fa-solid fa-circle-check"></i>Fresh ingredients</span>
+                <span> <i class="fa-solid fa-circle-check"></i>Quick delivery</span>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="popular section" id="popular">
+    <div class="section-heading">
+        <p class="subtitle">TASTY AND FRESH</p>
+        <h2>Popular Food</h2>
+        <p>Discover our delicious and popular dishes</p>
+    </div>
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="All">All</button>
+        <button class="filter-btn" data-filter="Burger">Burger</button>
+        <button class="filter-btn" data-filter="Pizza">Pizza</button>
+        <button class="filter-btn" data-filter="Biryani">Biryani</button>
+    </div>
+    <div class="food-container" id="foodContainer">
+        <div class="food-card" data-name="Cheese Burger" data-category="Burger" data-price="199">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=85"
+                alt="Cheese Burger">
+                <button class="heart-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="food-details">
+                <h3>Cheese Burger</h3>
+                <p>Juicy burger with fresh vegetables.</p>
+                <div class="food-bottom"><h4>₹199</h4>
+                    <button class="add-btn"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="food-card" data-name="Italian Pizza" data-category="Pizza"data-price="249">
+            <div class="food-image">
+                <img src="card-2.jpg"
+                alt="Italian Pizza">
+                <button class="heart-btn"> <i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="food-details">
+                <h3>Italian Pizza</h3>
+                <p>Fresh pizza with delicious toppings.</p>
+                <div class="food-bottom">
+                    <h4>₹249</h4>
+                    <button class="add-btn"><i class="fa-solid fa-plus"></i> Add to Cart </button>
+                </div>
+            </div>
+        </div>
+        <div class="food-card" data-name="Chicken Biryani"data-category="Biryani" data-price="229">
+            <div class="food-image">
+                <img src="chicken.jpg" alt="Chicken Biryani">
+                <button class="heart-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="food-details">
+                <h3>Chicken Biryani</h3>
+                <p>Spicy and flavourful biryani.</p>
+                <div class="food-bottom">
+                    <h4>₹229</h4>
+                    <button class="add-btn"><i class="fa-solid fa-plus"></i>Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="food-card" data-name="Veg Noodles" data-category="Chinese"data-price="179">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=85"
+                alt="Veg Noodles">
+                <button class="heart-btn"> <i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="food-details">
+                <h3>Veg Noodles</h3>
+                <p>Delicious noodles with fresh vegetables.</p>
+                <div class="food-bottom">
+                    <h4>₹179</h4>
+                    <button class="add-btn"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="food-card" data-name="Chocolate Cake" data-category="Desserts" data-price="149">
+            <div class="food-image">
+                <img src="cake2.jpg"alt="Chocolate Cake">
+                <button class="heart-btn"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="food-details">
+                <h3>Chocolate Cake</h3>
+                <p>Rich and soft chocolate delight.</p>
+                <div class="food-bottom">
+                    <h4>₹149</h4>
+                    <button class="add-btn"><i class="fa-solid fa-plus"></i> Add to Cart </button>
+                </div>
+            </div>
+        </div>
+        <div class="food-card" data-name="Classic Burger"data-category="Burger" data-price="169">
+            <div class="food-image">
+                <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=700&q=85"
+                alt="Classic Burger">
+                <button class="heart-btn"> <i class="fa-regular fa-heart"></i> </button>
+            </div>
+            <div class="food-details">
+                <h3>Classic Burger</h3>
+                <p>Classic taste with a crispy bite.</p>
+                <div class="food-bottom">
+                    <h4>₹169</h4>
+                    <button class="add-btn"> <i class="fa-solid fa-plus"></i> Add to Cart </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <p id="noResults" class="no-results" hidden> No food items found.</p>
+</section>
+<section class="offer">
+    <div class="offer-content">
+        <p class="subtitle">LIMITED TIME OFFER</p>
+        <h2>Get 20% OFF on your<br>First Order!</h2>
+        <p>Use Coupon Code: <strong>CRAVE20</strong></p>
+        <a href="#popular" class="offer-btn">Order Now</a>
+    </div>
+    <div class="offer-image">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=85"
+        alt="Pizza Offer">
+    </div>
+</section>
+<section class="testimonials section" id="testimonials">
+    <div class="section-heading">
+        <p class="subtitle">CUSTOMER STORIES</p>
+        <h2>What Our Customers Say</h2>
+        <p>Real experiences from our happy food lovers.</p>
+    </div>
+    <div class="carousel-container">
+        <button class="carousel-arrow" id="prevReview">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="carousel-wrapper">
+            <div class="carousel-track" id="carouselTrack">
+                <div class="testimonial-card">
+                    <div class="testimonial-top">
+                        <div class="customer-profile">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&q=85"
+                            alt="Rahul Sharma">
+                            <div>
+                                <h3>Rahul Sharma</h3>
+                                <span>Regular Customer</span>
+                            </div>
+                        </div><i class="fa-solid fa-quote-right quote-icon"></i>
+                    </div>
+                    <div class="stars"> ★★★★★ </div>
+                    <p class="review-text">
+                        "Fast delivery and delicious food every time.
+                        CraveKart is my favourite food destination!"
+                    </p>
+                    <div class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified Customer
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-top">
+                        <div class="customer-profile">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&q=85"
+                            alt="Priya Nair">
+                            <div>
+                                <h3>Priya Nair</h3>
+                                <span>Food Lover</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-quote-right quote-icon"></i>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">
+                        "I love the variety of dishes available here.
+                        Everything arrives fresh and tasty.
+                        A wonderful experience!"
+                    </p>
+                    <div class="verified"><i class="fa-solid fa-circle-check"></i> Verified Customer </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-top">
+                        <div class="customer-profile">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&q=85"
+                            alt="Arjun Kumar">
+                            <div>
+                                <h3>Arjun Kumar</h3>
+                                <span>Food Enthusiast</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-quote-right quote-icon"></i>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">
+                        "Great food choices and quick delivery.
+                        Everything arrived fresh and tasty.
+                        Highly recommended!"
+                    </p>
+                    <div class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified Customer
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-top">
+                        <div class="customer-profile">
+                            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=150&q=85"
+                            alt="Sneha Reddy">
+                            <div>
+                                <h3>Sneha Reddy</h3>
+                                <span>Happy Customer</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-quote-right quote-icon"></i>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">
+                        "Amazing food quality and wonderful service.
+                        I always enjoy ordering from CraveKart.
+                        Truly worth trying!"
+                    </p>
+                    <div class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified Customer
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-top">
+                        <div class="customer-profile">
+                            <img src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?w=150&q=85"
+                            alt="Vikram Singh">
+                            <div>
+                                <h3>Vikram Singh</h3>
+                                <span>Food Enthusiast</span>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-quote-right quote-icon"></i>
+                    </div>
+                    <div class="stars">★★★★★ </div>
+                    <p class="review-text">
+                        "Delicious food, affordable prices and
+                        quick delivery. CraveKart makes
+                        ordering food easy and enjoyable!"
+                    </p>
+                    <div class="verified">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Verified Customer
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-arrow" id="nextReview">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+    <div class="carousel-dots" id="carouselDots">
+        <button class="active"></button>
+        <button></button>
+        <button></button>
+    </div>
+</section>
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-utensils"></i>
+                Crave<span>Kart</span>
+            </a>
+            <p>
+                Delicious food delivered to your doorstep.
+                Bringing good food and happy moments together.
+            </p>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+            <a href="#popular">Popular Food</a>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+            <p><i class="fa-solid fa-envelope"></i> hello@cravekart.com</p>
+            <p><i class="fa-solid fa-location-dot"></i> India</p>
+        </div>
+        <div class="footer-column">
+            <h3>Opening Hours</h3>
+            <p>Monday - Saturday</p>
+            <p>9:00 AM - 10:00 PM</p>
+            <p>Sunday - 10:00 AM - 9:00 PM</p>
+        </div>
+    </div>
+    <div class="copyright">
+        © 2026 CraveKart. All Rights Reserved.
+    </div>
+</footer>
+<div class="modal-overlay" id="loginModal">
+    <div class="modal">
+        <button class="close-btn" data-close="loginModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="modal-icon">
+            <i class="fa-solid fa-user"></i>
+        </div>
+        <h2>Welcome Back!</h2>
+        <p>Please login to continue your order.</p>
+        <form id="loginForm">
+            <label>Email Address</label>
+            <input type="email"id="loginEmail" placeholder="Enter your email"required>
+            <label>Password</label>
+            <input type="password" id="loginPassword"placeholder="Enter your password" minlength="4" required>
+            <button type="submit" class="primary-btn login-submit"> Login </button>
+        </form>
+    </div>
+</div>
+<div class="modal-overlay" id="cartModal">
+    <div class="modal cart-modal">
+        <button class="close-btn" data-close="cartModal"><i class="fa-solid fa-xmark"></i> </button>
+        <h2>Your Shopping Cart</h2>
+        <div id="cartItems"></div>
+        <div class="cart-total">
+            <h3>Total:</h3>
+            <h3 id="cartTotal">₹0</h3>
+        </div>
+        <button class="primary-btn checkout-btn" id="checkoutButton">
+            Proceed to Checkout
+        </button>
+    </div>
+</div>
+<!-- CUSTOM MESSAGE -->
+<div class="toast" id="toast">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMessage"></span>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
